@@ -3,7 +3,7 @@
   "matchId": "241690125700337",
   "timestamp": 1796790235,
   "timeAgo": {
-   "number": 18,
+   "number": 19,
    "unit": "hours"
   },
   "clubs": {
@@ -2662,10 +2662,10 @@
       "seasonalKitId": "1085751296",
       "selectedKitType": "1",
       "customKitId": "7623",
-      "kitColor1": "16400136",
-      "kitColor2": "16773120",
-      "kitColor3": "592653",
-      "kitColor4": "592653",
+      "kitColor1": "5775459",
+      "kitColor2": "16696614",
+      "kitColor3": "15921906",
+      "kitColor4": "15921906",
       "customAwayKitId": "7534",
       "kitAColor1": "14935011",
       "kitAColor2": "4133724",
@@ -2676,7 +2676,7 @@
       "kitThrdColor2": "16765440",
       "kitThrdColor3": "396864",
       "kitThrdColor4": "16765440",
-      "dCustomKit": "0",
+      "dCustomKit": "1",
       "customKeeperKitId": "5005",
       "crestColor": "9127890",
       "crestAssetId": "99160901"
