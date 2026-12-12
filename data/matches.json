@@ -7309,10 +7309,10 @@
      "name": "Veterans FC2",
      "clubId": 884504,
      "regionId": 1128353074,
-     "teamId": 22,
+     "teamId": 10,
      "customKit": {
       "stadName": "Estadio de nive",
-      "kitId": "180227",
+      "kitId": "81920",
       "seasonalTeamId": "132550",
       "seasonalKitId": "1085849600",
       "selectedKitType": "0",
